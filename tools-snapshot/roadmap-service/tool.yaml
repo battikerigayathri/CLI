@@ -1,0 +1,27 @@
+id: 69fd9ca787f8068ef716079f
+name: Visual Roadmap Generator V2
+description: Professional visual Gantt chart generator using D3 and FAAS.
+type: FAAS
+input_modes:
+- text/plain
+output_modes:
+- application/json
+systemInstructions:
+- Pass the user's project details as 'prompt', or as message/text/query/description under input (nested arguments.tool_arguments supported).
+- Do not answer roadmap requests with plain JSON — clients must receive SVG/chartUrl from this FAAS run after the tool executes with the user's text prompt.
+- After this tool returns, never solicit slide-by-slide PowerPoint authoring, speaker notes, slide outlines, or "review each slide" prompts. The output is a Gantt chart asset; downstream kickoff/deck flows use it for template placeholder replacement only.
+arguments:
+  prompt:
+    description: The project description to convert into a roadmap.
+    required: true
+    type: string
+examples:
+- Generate a roadmap for a 3-month software development project.
+tags:
+- Roadmap
+- Gantt
+- D3
+createdBy: ''
+managedBy: []
+version: '3.9'
+functionId: b9cb1c3a-da4f-4c5c-b879-b0d609c992ad

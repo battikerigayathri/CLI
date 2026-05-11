@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "d3": "^7.9.0",
+    "jsdom": "^22.1.0"
+  },
+  "name": "roadmap-generator-v2",
+  "type":
